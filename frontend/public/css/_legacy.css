@@ -11212,21 +11212,13 @@ Tags: flexible-header, custom-colors, custom-menu, custom-logo, editor-style, fe
   --padding-right: 0px;
 }
 
-.elementor-11
-  .elementor-element.elementor-element-8812bef:not(
-    .elementor-motion-effects-element-type-background
-  ),
-.elementor-11
-  .elementor-element.elementor-element-8812bef
-  > .elementor-motion-effects-container
-  > .elementor-motion-effects-layer {
-  background-color: var(--e-global-color-accent);
-}
-
 .elementor-11 .elementor-element.elementor-element-1781bf5 {
   width: 100%;
   max-width: 100%;
   --icon-box-icon-margin: 15px;
+  border: 1px solid var(--e-global-color-accent);
+  padding: 20px;
+  box-shadow: 0 0 10px var(--e-global-color-accent);
 }
 
 .elementor-11
@@ -13529,8 +13521,9 @@ Tags: flexible-header, custom-colors, custom-menu, custom-logo, editor-style, fe
 
 .elementor-cta--layout-image-left .elementor-cta__bg-wrapper,
 .elementor-cta--layout-image-right .elementor-cta__bg-wrapper {
-  min-width: 50%;
+  min-width: 45%;
   width: auto;
+  min-height: 300px;
 }
 
 .elementor-cta--layout-image-left .elementor-cta__content,
@@ -14253,17 +14246,6 @@ Tags: flexible-header, custom-colors, custom-menu, custom-logo, editor-style, fe
   --padding-right: 0px;
 }
 
-.elementor-11
-  .elementor-element.elementor-element-8812bef:not(
-    .elementor-motion-effects-element-type-background
-  ),
-.elementor-11
-  .elementor-element.elementor-element-8812bef
-  > .elementor-motion-effects-container
-  > .elementor-motion-effects-layer {
-  background-color: var(--e-global-color-accent);
-}
-
 .elementor-11 .elementor-element.elementor-element-1781bf5 {
   width: 100%;
   max-width: 100%;
@@ -14337,6 +14319,9 @@ Tags: flexible-header, custom-colors, custom-menu, custom-logo, editor-style, fe
 .elementor-11 .elementor-element.elementor-element-6e86420 {
   width: 100%;
   max-width: 100%;
+  border: 1px solid var(--e-global-color-accent);
+  padding: 20px;
+  box-shadow: 0 0 10px var(--e-global-color-accent);
 }
 
 .elementor-11
@@ -14407,6 +14392,9 @@ Tags: flexible-header, custom-colors, custom-menu, custom-logo, editor-style, fe
 .elementor-11 .elementor-element.elementor-element-5bde496 {
   width: 100%;
   max-width: 100%;
+  border: 1px solid var(--e-global-color-accent);
+  padding: 20px;
+  box-shadow: 0 0 10px var(--e-global-color-accent);
 }
 
 .elementor-11

@@ -4,7 +4,7 @@
       <nav aria-label="Menu" class="elementor-nav-menu--main elementor-nav-menu__container elementor-nav-menu--layout-horizontal e--pointer-underline e--animation-fade">
         <ul id="menu-1-16a59fc" class="elementor-nav-menu">
           {% for menu in config.extra.menu %}
-            {% if menu.url != "/" and current_path is starting_with(menu.url) or current_path == "/" and menu.url == "/" %}
+            {% if menu.url != "/" and current_path is starting_with(pat=menu.url) or current_path == "/" and menu.url == "/" %}
             <li class="menu-item menu-item-type-post_type menu-item-object-page current-menu-item page_item page-item-9 current_page_item menu-item-18">
               <a href="{{ get_url(path=menu.url, trailing_slash=true) }}" aria-current="page" class="elementor-item elementor-item-active">
                 {{ menu.name }}
@@ -31,7 +31,7 @@
       <nav class="elementor-nav-menu--dropdown elementor-nav-menu__container" aria-hidden=true>
         <ul id="menu-2-16a59fc" class="elementor-nav-menu">
             {% for menu in config.extra.menu %}
-              {% if menu.url != "/" and current_path is starting_with(menu.url) or current_path == "/" and menu.url == "/" %}
+              {% if menu.url != "/" and current_path is starting_with(pat=menu.url) or current_path == "/" and menu.url == "/" %}
                 <li class="menu-item menu-item-type-post_type menu-item-object-page current-menu-item page_item page-item-9 current_page_item menu-item-18">
                   <a href="{{ get_url(path=menu.url) }}" aria-current="page" class="elementor-item elementor-item-active" tabindex="2">
                     {{ menu.name }}
